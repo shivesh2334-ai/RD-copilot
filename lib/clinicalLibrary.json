@@ -215,7 +215,7 @@
     "items": [
       {
         "label": "ECG in ER",
-        "href": "https://cardioguide-emergency-ecg-assessment-knowledge-ba.ai.studio/"
+        "href": "https://ecg-learn-acs.vercel.app/"
       },
       {
         "label": "Acute Chest pain :evaluation",
