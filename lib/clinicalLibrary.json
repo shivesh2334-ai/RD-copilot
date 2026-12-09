@@ -220,6 +220,10 @@
       {
         "label": "Acute Chest pain :evaluation",
         "href": "https://acute-chest-pain.vercel.app/"
+      },
+      {
+        "label": "Hypertension-ER",
+        "href": "https://hypertensive-emergency-blue.vercel.app/"
       }
     ]
   },
