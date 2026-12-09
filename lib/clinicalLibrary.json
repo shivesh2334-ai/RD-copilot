@@ -209,10 +209,6 @@
         "href": "https://pacemaker-interrogation.ai.studio/"
       },
       {
-        "label": "CVD risk calculator",
-        "href": "https://risk-calculator-indol-eight.vercel.app/"
-      },
-      {
         "label": "Lipidology",
         "href": "https://lipid-clinical-companion.vercel.app/"
       }
@@ -332,8 +328,8 @@
     "heading": "Calculators",
     "items": [
       {
-        "label": "Combined Cardiac risk calculator",
-        "href": "https://risk-calculator-1.ai.studio/#top"
+        "label": "CVD risk calculator",
+        "href": "https://risk-calculator-indol-eight.vercel.app/"
       }
     ]
   }
