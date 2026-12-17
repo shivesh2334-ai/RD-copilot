@@ -233,6 +233,10 @@
       {
         "label": "COPD assessment",
         "href": "https://cops-assessment.vercel.app/"
+      },
+      {
+        "label": "Tuberculosis",
+        "href": "https://tuberculosis-reference.vercel.app/"
       }
     ]
   },
