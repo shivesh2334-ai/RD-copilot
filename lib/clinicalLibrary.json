@@ -345,5 +345,14 @@
         "href": "https://mediround-reference.vercel.app/"
       }
     ]
+  },
+  {
+    "heading": "Rheumatology reference",
+    "items": [
+      {
+        "label": "Rheumatology Reference",
+        "href": "https://rheumatology-reference.vercel.app/"
+      }
+    ]
   }
 ]
